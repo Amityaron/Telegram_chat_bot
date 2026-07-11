@@ -56,7 +56,7 @@ DEFAULT_ETFS = [
     "UYG",
     "TA35.TA",
     "SVIX","NVDA","META","MU",
-    "TSMC"
+    "TSM"
 ]
 
 
