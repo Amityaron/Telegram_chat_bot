@@ -99,12 +99,6 @@ Tickers are stripped of surrounding whitespace and converted to uppercase. When 
 ### Example output
 
 <p align="center">
-  <img src="assets/example-response.png" alt="Illustrative Telegram command and a ranked response table with ticker, price, price Z-score and difference Z-score columns." width="100%">
-</p>
-
-*Illustrative mockup with synthetic numbers; the actual bot returns a monospace text table in Telegram, not an image or live dashboard.*
-
-<p align="center">
   <img src="z_score_bot.jpeg" alt="Actual Telegram screenshot of Z_Score_bot responding to the /table command with a ranked Finance Z-Score Table." width="420">
 </p>
 
